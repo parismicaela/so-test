@@ -17,3 +17,13 @@ markdown ~ html
     git config user.email micaela.valente@davinci.edu.ar
 ```
 
+``` bash
+    git add <nombre>
+```
+
+``` bash
+    git commit -m
+```
+
+Ahora cambiamos el archivo
+
